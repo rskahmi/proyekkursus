@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782926525507",
+    "project_id": "layanankursus-4372a",
+    "storage_bucket": "layanankursus-4372a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782926525507:android:95745c060c629d8fdc10f6",
+        "android_client_info": {
+          "package_name": "com.example.proyekkursus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIVMNn6bQEZ-W17V8mWK7PizZaXSP5LYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
